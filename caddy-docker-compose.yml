@@ -9,4 +9,4 @@ services:
     volumes:
       - /srv/docker/caddy/Caddyfile:/etc/caddy/Caddyfile:ro
       - /srv/docker/caddy/data:/data
-      - /srv/d
+      - /srv/docker/caddy/config:/config
